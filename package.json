@@ -1,0 +1,9 @@
+{
+  "name": "sanada-gunaydin-orspcucu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-friendly link shortener and click analytics dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "better-sqlite3": "^11.8.1", "express": "^4.21.2" }
+}
